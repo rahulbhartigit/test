@@ -1,0 +1,10 @@
+{
+  "venvPath": "/home/rahul/development/aiforbharat (Copy)/backend",
+  "venv": "venv",
+  "pythonVersion": "3.12",
+  "executionEnvironments": [
+    {
+      "root": "backend"
+    }
+  ]
+}

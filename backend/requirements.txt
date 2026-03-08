@@ -1,0 +1,75 @@
+# ==============================
+# FASTAPI SERVER
+# ==============================
+fastapi
+uvicorn[standard]
+
+# ==============================
+# DATABASE
+# ==============================
+sqlalchemy
+psycopg2-binary
+alembic
+
+# ==============================
+# DATA VALIDATION
+# ==============================
+pydantic
+python-multipart
+
+# ==============================
+# ENVIRONMENT VARIABLES
+# ==============================
+python-dotenv
+
+# ==============================
+# AUTHENTICATION (if using JWT)
+# ==============================
+python-jose[cryptography]
+passlib[bcrypt]
+
+# ==============================
+# DATE & UTILITIES
+# ==============================
+python-dateutil
+
+# ==============================
+# DATA ANALYTICS / GRAPHS (optional but recommended)
+# ==============================
+pandas
+numpy
+
+# ==============================
+# HTTP REQUESTS (YouTube API etc.)
+# ==============================
+requests
+httpx
+
+# ==============================
+# ASYNC SUPPORT
+# ==============================
+anyio
+
+# ==============================
+# AWS (Bedrock AI)
+# ==============================
+boto3
+
+# ==============================
+# GOOGLE AUTH & YOUTUBE API
+# ==============================
+google-auth
+google-auth-oauthlib
+google-api-python-client
+
+# ==============================
+# SESSION & SECURITY
+# ==============================
+itsdangerous
+starlette
+
+# ==============================
+# CACHING
+# ==============================
+redis
+
